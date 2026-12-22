@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El comune italiano y el problema de la traducción jurada | Marriage Certificate Apostilles</title>
+<meta name="description" content="El reconocimiento en Italia de las actas de matrimonio de EE. UU. corre a través de un sistema de registros civiles locales, los comuni, y la apostilla es solo la primera mitad de">
+<link rel="canonical" href="https://www.marriagecertificateapostilles.com/blog/the-italian-comune-and-the-sworn-translation-problem-en-espanol/">
+<link rel="alternate" hreflang="en" href="https://www.marriagecertificateapostilles.com/blog/the-italian-comune-and-the-sworn-translation-problem/">
+<link rel="alternate" hreflang="es" href="https://www.marriagecertificateapostilles.com/blog/the-italian-comune-and-the-sworn-translation-problem-en-espanol/">
+<meta property="og:title" content="El comune italiano y el problema de la traducción jurada">
+<meta property="og:description" content="El reconocimiento en Italia de las actas de matrimonio de EE. UU. corre a través de un sistema de registros civiles locales, los comuni, y la apostilla es solo la primera mitad de">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.marriagecertificateapostilles.com/blog/the-italian-comune-and-the-sworn-translation-problem-en-espanol/">
+<meta property="og:site_name" content="Marriage Certificate Apostilles">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e1f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --midnight: #0a0e1f;
+    --midnight-2: #15172a;
+    --midnight-3: #1d1f36;
+    --champagne: #d4af6f;
+    --champagne-bright: #e8c989;
+    --ink: #f4f0e8;
+    --ink-dim: #b8b4ae;
+    --ink-faint: #6e6a64;
+    --hairline: rgba(212, 175, 111, 0.25);
+    --hairline-strong: rgba(212, 175, 111, 0.55);
+    --rule: rgba(184, 180, 174, 0.12);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--midnight);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body { overflow-x: hidden; }
+  a { color: var(--champagne); text-decoration: none; transition: color 0.2s ease; }
+  a:hover { color: var(--champagne-bright); }
+  ::selection { background: var(--champagne); color: var(--midnight); }
+
+  /* ===== TOP NAV ===== */
+  nav.top {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    z-index: 10;
+    padding: 28px 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  nav.top.solid {
+    position: relative;
+    background: var(--midnight);
+    border-bottom: 1px solid var(--hairline);
+  }
+  nav.top .brand {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+  }
+  nav.top .brand a { color: inherit; }
+  nav.top .brand .accent {
+    color: var(--champagne);
+    font-style: italic;
+    font-weight: 400;
+  }
+  nav.top ul {
+    list-style: none;
+    display: flex;
+    gap: 36px;
+  }
+  nav.top ul a {
+    color: var(--ink-dim);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 400;
+  }
+  nav.top ul a:hover { color: var(--champagne); }
+  nav.top .phone {
+    color: var(--champagne);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    width: 100%;
+    height: 92vh;
+    min-height: 680px;
+    overflow: hidden;
+  }
+  .hero.compact { height: 72vh; min-height: 540px; }
+  .hero .photo {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center 40%;
+    filter: saturate(0.78) contrast(1.08) brightness(0.82);
+    transform: scale(1.05);
+  }
+  .hero .grade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(10, 14, 31, 0.45) 0%,
+      rgba(10, 14, 31, 0.15) 40%,
+      rgba(10, 14, 31, 0.55) 75%,
+      rgba(10, 14, 31, 0.95) 100%
+    );
+  }
+  .hero .cool {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      ellipse at 50% 30%,
+      rgba(40, 50, 95, 0.35) 0%,
+      rgba(10, 14, 31, 0.65) 100%
+    );
+    mix-blend-mode: multiply;
+  }
+  .hero .vignette {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      ellipse at center,
+      transparent 50%,
+      rgba(10, 14, 31, 0.55) 100%
+    );
+  }
+  .hero .content {
+    position: relative;
+    z-index: 5;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 56px 88px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  .hero .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--champagne);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 500;
+    margin-bottom: 28px;
+  }
+  .hero .eyebrow::before {
+    content: "";
+    display: inline-block;
+    width: 36px;
+    height: 1px;
+    background: var(--champagne);
+  }
+  .hero h1 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: clamp(42px, 5.4vw, 80px);
+    line-height: 1.04;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    max-width: 920px;
+    margin-bottom: 28px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--champagne-bright);
+  }
+  .hero .sub {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--ink-dim);
+    max-width: 600px;
+    font-weight: 300;
+    margin-bottom: 44px;
+  }
+  .hero .actions {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--champagne);
+    color: var(--midnight);
+    padding: 18px 32px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .btn-primary:hover {
+    background: var(--champagne-bright);
+    transform: translateY(-1px);
+    color: var(--midnight);
+  }
+  .btn-primary .arrow { transition: transform 0.2s ease; }
+  .btn-primary:hover .arrow { transform: translateX(4px); }
+  .btn-ghost {
+    color: var(--ink);
+    padding: 18px 4px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-bottom: 1px solid var(--hairline-strong);
+    transition: border-color 0.2s ease, color 0.2s ease;
+  }
+  .btn-ghost:hover { color: var(--champagne); border-color: var(--champagne); }
+
+  /* ===== STAKES BAND ===== */
+  .stakes {
+    background: var(--midnight);
+    padding: 96px 56px;
+    border-top: 1px solid var(--hairline);
+  }
+  .stakes .inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 88px;
+    align-items: start;
+  }
+  .stakes .label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--champagne);
+    font-weight: 500;
+    padding-top: 10px;
+    border-top: 1px solid var(--champagne);
+    display: inline-block;
+  }
+  .stakes h2 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: clamp(26px, 3vw, 38px);
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    max-width: 760px;
+  }
+  .stakes h2 em { font-style: italic; color: var(--champagne-bright); font-weight: 400; }
+
+  /* ===== USE CASE BLOCKS (state pages) ===== */
+  .usecases {
+    background: var(--midnight);
+    padding: 96px 56px;
+    border-top: 1px solid var(--hairline);
+  }
+  .usecases .inner { max-width: 1400px; margin: 0 auto; }
+  .usecases .section-label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--champagne);
+    font-weight: 500;
+    padding-top: 10px;
+    border-top: 1px solid var(--champagne);
+    display: inline-block;
+    margin-bottom: 32px;
+  }
+  .usecases h2 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: clamp(28px, 3.4vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    max-width: 880px;
+    margin-bottom: 64px;
+  }
+  .usecase-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--hairline);
+  }
+  .usecase {
+    background: var(--midnight);
+    padding: 48px 44px;
+  }
+  .usecase.lead {
+    background: var(--midnight-2);
+    grid-column: 1 / -1;
+    padding: 56px 56px;
+    border: 1px solid var(--hairline-strong);
+  }
+  .usecase .num {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: 13px;
+    color: var(--champagne);
+    letter-spacing: 0.04em;
+    margin-bottom: 16px;
+    display: block;
+  }
+  .usecase h3 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .usecase.lead h3 { font-size: 32px; }
+  .usecase .tagline {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--champagne);
+    font-weight: 500;
+    margin-bottom: 24px;
+  }
+  .usecase p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--ink-dim);
+    font-weight: 300;
+    margin-bottom: 16px;
+  }
+  .usecase .consequence {
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--ink);
+    border-left: 2px solid var(--champagne);
+    padding-left: 20px;
+    margin-top: 24px;
+  }
+  .usecase.lead p { font-size: 16px; }
+  .usecase.lead .consequence { font-size: 19px; }
+
+  /* ===== PITFALL BAND ===== */
+  .pitfall {
+    background: var(--midnight-2);
+    padding: 80px 56px;
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .pitfall .inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .pitfall .label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--champagne);
+    font-weight: 500;
+    margin-bottom: 28px;
+    display: block;
+  }
+  .pitfall p {
+    font-family: 'Newsreader', serif;
+    font-weight: 400;
+    font-size: clamp(22px, 2.4vw, 30px);
+    line-height: 1.4;
+    letter-spacing: -0.005em;
+    color: var(--ink);
+  }
+  .pitfall p em { font-style: italic; color: var(--champagne-bright); }
+
+  /* ===== CORRIDORS BAND ===== */
+  .corridors {
+    background: var(--midnight);
+    padding: 80px 56px;
+    border-top: 1px solid var(--hairline);
+  }
+  .corridors .inner { max-width: 1400px; margin: 0 auto; }
+  .corridors .section-label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--champagne);
+    font-weight: 500;
+    padding-top: 10px;
+    border-top: 1px solid var(--champagne);
+    display: inline-block;
+    margin-bottom: 24px;
+  }
+  .corridors h3 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: clamp(24px, 2.6vw, 32px);
+    line-height: 1.25;
+    color: var(--ink);
+    margin-bottom: 32px;
+    max-width: 720px;
+  }
+  .corridor-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    list-style: none;
+  }
+  .corridor-list li {
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--ink-dim);
+    padding: 10px 18px;
+    border: 1px solid var(--hairline);
+    transition: border-color 0.2s ease, color 0.2s ease;
+  }
+  .corridor-list li:hover { border-color: var(--champagne); color: var(--champagne-bright); }
+
+  /* ===== CTA BAND ===== */
+  .cta {
+    background: var(--midnight-2);
+    padding: 96px 56px;
+    border-top: 1px solid var(--hairline);
+    text-align: center;
+  }
+  .cta .inner { max-width: 760px; margin: 0 auto; }
+  .cta .label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--champagne);
+    font-weight: 500;
+    margin-bottom: 24px;
+    display: block;
+  }
+  .cta h2 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: clamp(28px, 3.4vw, 44px);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 24px;
+  }
+  .cta h2 em { font-style: italic; color: var(--champagne-bright); font-weight: 400; }
+  .cta p {
+    font-size: 16px;
+    color: var(--ink-dim);
+    max-width: 580px;
+    margin: 0 auto 36px;
+    line-height: 1.7;
+  }
+
+  /* ===== STATE GRID ===== */
+  .grid-section {
+    background: var(--midnight);
+    padding: 72px 56px 120px;
+    border-top: 1px solid var(--hairline);
+  }
+  .grid-section .header {
+    max-width: 1400px;
+    margin: 0 auto 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 1px solid var(--hairline);
+    padding-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .grid-section .header h3 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: 32px;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .grid-section .header .meta {
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+  .grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+  }
+  .grid.dense { grid-template-columns: repeat(5, 1fr); }
+  .card {
+    position: relative;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    background: var(--midnight-2);
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+  .card .photo {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    filter: saturate(0.7) contrast(1.05) brightness(0.7);
+    transition: filter 0.4s ease, transform 0.6s ease;
+  }
+  .card:hover .photo {
+    filter: saturate(0.85) contrast(1.1) brightness(0.85);
+    transform: scale(1.04);
+  }
+  .card .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(10, 14, 31, 0.2) 0%,
+      rgba(10, 14, 31, 0.15) 35%,
+      rgba(10, 14, 31, 0.85) 80%,
+      rgba(10, 14, 31, 0.95) 100%
+    );
+  }
+  .card .label {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    padding: 24px 22px 22px;
+    z-index: 2;
+  }
+  .card .label .num {
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    color: var(--champagne);
+    text-transform: uppercase;
+    font-weight: 500;
+    margin-bottom: 8px;
+    display: block;
+  }
+  .card .label .name {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.15;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .card::after {
+    content: "";
+    position: absolute;
+    bottom: 0; left: 0;
+    height: 2px;
+    width: 0;
+    background: var(--champagne);
+    transition: width 0.4s ease;
+    z-index: 3;
+  }
+  .card:hover::after { width: 100%; }
+
+  /* ===== ARTICLE / BLOG ===== */
+  article.post {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 80px 32px 120px;
+  }
+  article.post .meta {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--champagne);
+    font-weight: 500;
+    margin-bottom: 24px;
+  }
+  article.post h1 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: clamp(34px, 4.4vw, 56px);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 32px;
+  }
+  article.post h1 em { font-style: italic; color: var(--champagne-bright); font-weight: 400; }
+  article.post .lede {
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--ink-dim);
+    margin-bottom: 48px;
+    border-left: 2px solid var(--champagne);
+    padding-left: 24px;
+  }
+  article.post h2 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 1.25;
+    color: var(--ink);
+    margin: 56px 0 20px;
+    letter-spacing: -0.01em;
+  }
+  article.post h3 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: 22px;
+    color: var(--ink);
+    margin: 40px 0 14px;
+  }
+  article.post p {
+    font-size: 17px;
+    line-height: 1.75;
+    color: var(--ink-dim);
+    margin-bottom: 22px;
+    font-weight: 300;
+  }
+  article.post p strong { color: var(--ink); font-weight: 500; }
+  article.post .pull {
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.4;
+    color: var(--champagne-bright);
+    margin: 48px 0;
+    padding: 0 32px;
+    text-align: center;
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+  article.post .closing {
+    margin-top: 64px;
+    padding-top: 32px;
+    border-top: 1px solid var(--hairline);
+  }
+
+  /* ===== CONTACT FORM ===== */
+  .form-section {
+    background: var(--midnight);
+    padding: 96px 56px;
+    border-top: 1px solid var(--hairline);
+  }
+  .form-section .inner {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .form-section .section-label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--champagne);
+    font-weight: 500;
+    padding-top: 10px;
+    border-top: 1px solid var(--champagne);
+    display: inline-block;
+    margin-bottom: 28px;
+  }
+  .form-section h2 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: clamp(30px, 3.6vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+  .form-section h2 em { font-style: italic; color: var(--champagne-bright); font-weight: 400; }
+  .form-section .sub {
+    font-size: 16px;
+    color: var(--ink-dim);
+    line-height: 1.7;
+    margin-bottom: 48px;
+  }
+  form.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  form.contact label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  form.contact .row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  form.contact .field-label {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    font-weight: 500;
+  }
+  form.contact input,
+  form.contact select,
+  form.contact textarea {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--hairline);
+    padding: 14px 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: var(--ink);
+    font-weight: 300;
+    transition: border-color 0.2s ease;
+    border-radius: 0;
+  }
+  form.contact input:focus,
+  form.contact select:focus,
+  form.contact textarea:focus {
+    outline: none;
+    border-color: var(--champagne);
+  }
+  form.contact select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3e%3cpath fill='%23d4af6f' d='M6 8L0 0h12z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 4px center;
+    padding-right: 32px;
+    cursor: pointer;
+  }
+  form.contact select option {
+    background: var(--midnight-2);
+    color: var(--ink);
+  }
+  form.contact textarea {
+    min-height: 120px;
+    resize: vertical;
+  }
+  form.contact button {
+    align-self: flex-start;
+    margin-top: 16px;
+    background: var(--champagne);
+    color: var(--midnight);
+    border: none;
+    padding: 18px 36px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+    font-family: 'Inter', sans-serif;
+  }
+  form.contact button:hover {
+    background: var(--champagne-bright);
+    transform: translateY(-1px);
+  }
+
+  /* ===== FOOTER ===== */
+  footer.site {
+    background: var(--midnight-2);
+    padding: 72px 56px 40px;
+    border-top: 1px solid var(--hairline);
+  }
+  footer.site .inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 56px;
+  }
+  footer.site h4 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    color: var(--champagne);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+  footer.site .brand-block .brand-name {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: 22px;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+  footer.site .brand-block .brand-name .accent {
+    color: var(--champagne);
+    font-style: italic;
+    font-weight: 400;
+  }
+  footer.site .brand-block p {
+    font-size: 14px;
+    color: var(--ink-dim);
+    line-height: 1.7;
+    max-width: 360px;
+    font-weight: 300;
+  }
+  footer.site ul { list-style: none; }
+  footer.site ul li { margin-bottom: 10px; }
+  footer.site ul a {
+    color: var(--ink-dim);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+  }
+  footer.site ul a:hover { color: var(--champagne); }
+  footer.site .legal {
+    max-width: 1400px;
+    margin: 64px auto 0;
+    padding-top: 24px;
+    border-top: 1px solid var(--hairline);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 900px) {
+    nav.top { padding: 20px 24px; flex-wrap: wrap; gap: 16px; }
+    nav.top ul { display: none; }
+    .hero .content { padding: 0 24px 56px; }
+    .stakes { padding: 64px 24px; }
+    .stakes .inner { grid-template-columns: 1fr; gap: 24px; }
+    .usecases { padding: 64px 24px; }
+    .usecase-grid { grid-template-columns: 1fr; }
+    .usecase, .usecase.lead { padding: 36px 28px; }
+    .pitfall { padding: 56px 24px; }
+    .corridors { padding: 56px 24px; }
+    .cta { padding: 64px 24px; }
+    .grid-section { padding: 48px 24px 80px; }
+    .grid, .grid.dense { grid-template-columns: repeat(2, 1fr); }
+    .grid-section .header { flex-direction: column; align-items: flex-start; gap: 12px; }
+    article.post { padding: 56px 24px 80px; }
+    .form-section { padding: 64px 24px; }
+    form.contact .row { grid-template-columns: 1fr; }
+    footer.site { padding: 56px 24px 32px; }
+    footer.site .inner { grid-template-columns: 1fr 1fr; gap: 40px; }
+  }
+  @media (max-width: 560px) {
+    footer.site .inner { grid-template-columns: 1fr; }
+  }
+</style>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Marriage Certificate Apostilles","url":"https://www.marriagecertificateapostilles.com/","telephone":"+1-848-467-7740","email":"jared@apostillellc.com","description":"Apostille and authentication of marriage certificates for use abroad, including consular marriage registration, foreign spousal residency, and citizenship through marriage.","parentOrganization":{"@type":"Organization","name":"American Apostille","legalName":"American Apostille and Notary Services LLC","url":"https://www.apostillellc.com"}}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "El comune italiano y el problema de la traducción jurada",
+  "url": "https://www.marriagecertificateapostilles.com/blog/the-italian-comune-and-the-sworn-translation-problem-en-espanol/",
+  "author": {
+    "@type": "Organization",
+    "name": "Marriage Certificate Apostilles"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Marriage Certificate Apostilles"
+  },
+  "inLanguage": "es"
+}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.marriagecertificateapostilles.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.marriagecertificateapostilles.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "El comune italiano y el problema de la traducción jurada", "item": "https://www.marriagecertificateapostilles.com/blog/the-italian-comune-and-the-sworn-translation-problem-en-espanol/"}]}</script>
+</head>
+<body>
+<nav class="top solid">
+  <div class="brand"><a href="/">Marriage Certificate <span class="accent">Apostilles</span></a></div>
+  <ul>
+    <li><a href="/states/">Estados</a></li>
+    <li><a href="/provinces/">Provincias</a></li>
+    <li><a href="/blog/">Diario</a></li>
+    <li><a href="/contact/">Contacto</a></li>
+  </ul>
+  <a href="tel:+1-848-467-7740" class="phone">(848) 467-7740</a>
+</nav>
+<section class="hero compact">
+  <div class="photo" style="background-image: url('/img/states/_blog.jpg');"></div>
+  <div class="cool"></div>
+  <div class="grade"></div>
+  <div class="vignette"></div>
+  <div class="content">
+    <div class="eyebrow">Diario &middot; Práctica por país</div>
+    <h1>El comune italiano <em>y el problema de la traducción jurada</em></h1>
+    <p class="sub">El reconocimiento en Italia de las actas de matrimonio de EE. UU. corre a través de un sistema de registros civiles locales, los comuni, y la apostilla es solo la primera mitad de la cadena documental. La segunda mitad es donde fracasa la mayoría de las presentaciones estadounidenses.</p>
+    <div class="actions">
+      <a href="/contact/" class="btn-primary">Iniciar una solicitud <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+<article class="post">
+  <div class="meta">Primavera de 2026 &middot; Práctica por país</div>
+  <h2>Italia es signataria de La Haya, y esa es la parte fácil</h2>
+<p>Italia es signataria del Convenio de La Haya sobre la Apostilla de 1961, lo que significa que un acta de matrimonio estadounidense correctamente apostillada satisface el requisito internacional de autenticación. La apostilla estatal que emite la Secretaría de Estado de EE. UU. lleva el acta a través del umbral internacional. Esa parte es sencilla.</p>
+<p>Lo que no es sencillo es lo que pasa después. El acta de matrimonio estadounidense apostillada, al llegar a Italia, debe presentarse ante un comune, un registro civil local, para su reconocimiento y registro. El comune es la autoridad operativa. Los requisitos del comune varían. Y los requisitos del comune incluyen un paso que la propia apostilla no cubre: la traducción jurada.</p>
+<div class="pull">La apostilla autentica el documento. La traducción jurada lo hace legible. Italia exige las dos, y el comune es el juez de si la traducción califica.</div>
+<h2>Traducción jurada, no traducción certificada</h2>
+<p>Las parejas estadounidenses que se preparan para una solicitud de residencia en Italia o un reconocimiento de matrimonio suelen encargar una traducción a un servicio que produce lo que llama una traducción certificada: una declaración firmada del traductor que atestigua la exactitud de la traducción. Esto no es lo que Italia exige. Italia exige una traducción jurada, llamada traduzione giurata o traduzione asseverata, que es una traducción producida por un traductor inscrito ante un tribunal italiano y jurada ante ese tribunal o ante un notario en Italia.</p>
+<p>Las dos no son intercambiables. Una traducción certificada producida en EE. UU., incluso acompañada de una apostilla de la declaración jurada del traductor, por lo general no basta para un comune italiano. La traducción tiene que jurarse en Italia, por un traductor inscrito en el sistema italiano, antes de que el documento sea aceptable para el registro civil.</p>
+<h2>Por qué esto toma por sorpresa a los estadounidenses</h2>
+<p>La orientación oficial de los consulados italianos en Estados Unidos a veces es ambigua en este punto. Algunos consulados aceptan traducciones producidas en EE. UU. para fines de solicitud de visado, es decir, la traducción pasa el corte para obtener el sello del visado, pero el comune rechaza después la misma traducción cuando el documento se presenta para el registro civil en Italia. El visado se concede, la mudanza se hace, y la solicitud de residencia se atasca después en la etapa del registro local porque la cadena documental no satisface los estándares del derecho civil italiano.</p>
+<p>Los estadounidenses que a estas alturas ya se mudaron a Italia quedan entonces en la posición de tener que encargar una traducción jurada localmente, a veces con un traductor de una provincia distinta de su comune de residencia, a veces con pasos notariales adicionales que la traducción original producida en EE. UU. trató de atajar.</p>
+<h2>Variación por comune</h2>
+<p>El registro civil italiano está descentralizado. Distintos comuni tienen prácticas distintas, personal distinto, interpretaciones distintas de la misma ley nacional. Una cadena documental que satisface a un comune puede ser rechazada por uno vecino. Las parejas estadounidenses que se mudan a Italia suelen descubrir esta variabilidad solo después de haber presentado su paquete.</p>
+<p>La variabilidad es más aguda en los comuni pequeños, donde el registrador puede manejar solo un puñado de registros de matrimonios extranjeros al año y donde hay menos familiaridad institucional con el aspecto de una apostilla estadounidense, lo que implican sus convenciones específicas de formato y qué documentación adicional exige o no exige. El registrador actúa de buena fe, pero ante la falta de práctica regular, el camino de menor resistencia es pedir documentación adicional en lugar de registrar el matrimonio con la fuerza de los materiales presentados.</p>
+<h2>Lo que la cadena realmente exige</h2>
+<p>Un acta de matrimonio estadounidense destinada a registrarse en un comune italiano por lo general requiere: la copia certificada original del acta de matrimonio emitida por el estado, con la apostilla estatal correctamente colocada; la traducción jurada producida por un traductor inscrito ante un tribunal italiano; la presentación ante el comune de residencia con cualquier documento adicional que el comune específico exija (que puede incluir las actas de nacimiento de las partes, también apostilladas y traducidas bajo juramento, según la finalidad del registro).</p>
+<p>El orden de las operaciones importa. La apostilla se coloca sobre el acta original antes de que el documento salga de Estados Unidos. La traducción jurada se produce en Italia después de la llegada. Tratar de combinar los pasos, hacer que un traductor en EE. UU. produzca una traducción al italiano que después se notariza y se apostilla en EE. UU., es el modo de fracaso más común y el comune rara vez lo acepta.</p>
+<div class="closing"><p>Marriage Certificate Apostilles gestiona el lado estadounidense de la cadena: la certificación y la apostilla estatales que inician el viaje del documento. La traducción jurada italiana se gestiona dentro del país, y ofrecemos orientación para coordinar las dos mitades del proceso para que el documento llegue completo al comune.</p></div>
+<div class="related-guides">
+<h2>Guías relacionadas</h2>
+<ul>
+<li><a href="https://www.marriagecertificateapostilles.com/blog/italian-citizenship-by-marriage-and-the-marriage-certificate-en-espanol/">Ciudadanía italiana por matrimonio: el acta tiene que llegar primero a Italia</a></li>
+<li><a href="https://www.marriagecertificateapostilles.com/blog/registering-a-us-marriage-in-italy-en-espanol/">Registrar un matrimonio de EE. UU. en Italia: el expediente de transcripción</a></li>
+<li><a href="https://www.marriagecertificateapostilles.com/blog/divorce-decree-apostille-for-italy-en-espanol/">Apostilla de la sentencia de divorcio para Italia: la transcripción y el certificado de no apelación</a></li>
+</ul>
+<p class="related-hub">En nuestro sitio principal: <a href="https://www.apostillellc.com/marriage-certificate-apostille">Marriage certificate apostille services</a> (American Apostille)</p>
+</div>
+</article>
+<section class="cta">
+  <div class="inner">
+    <span class="label">Iniciar una solicitud</span>
+    <h2>¿Tiene un acta de matrimonio que tiene que cruzar una frontera? <em>Nosotros nos encargamos de la cadena.</em></h2>
+    <p>Tell us the state of issue and the destination country. We'll quote the path from there.</p>
+    <a href="/contact/" class="btn-primary">Inicie su solicitud <span class="arrow">→</span></a>
+  </div>
+</section>
+<footer class="site">
+  <div class="inner">
+    <div class="brand-block">
+      <div class="brand-name">Marriage Certificate <span class="accent">Apostilles</span></div>
+      <p>Apostilla y autenticación de actas de matrimonio de EE. UU. para uso internacional. Rutas estatales, federales y consulares para el registro de matrimonios en el extranjero, la residencia en el extranjero y el reconocimiento de documentos en el extranjero.</p>
+    </div>
+    <div>
+      <h4>Secciones</h4>
+      <ul>
+        <li><a href="/states/">Todos los estados</a></li>
+        <li><a href="/provinces/">Provincias canadienses</a></li>
+        <li><a href="/territories/">Territorios de EE. UU.</a></li>
+        <li><a href="/blog/">Diario</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Casos de uso</h4>
+      <ul>
+        <li><a href="/contact/">Registro de matrimonio en el extranjero</a></li>
+        <li><a href="/contact/">Residencia en el extranjero</a></li>
+        <li><a href="/contact/">Reconocimiento de divorcio</a></li>
+        <li><a href="/contact/">Jubilación en el extranjero</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="tel:+1-848-467-7740">(848) 467-7740</a></li>
+        <li><a href="mailto:jared@apostillellc.com">jared@apostillellc.com</a></li>
+        <li><a href="/contact/">Iniciar una solicitud</a></li>
+        <li><a href="/about/">Nosotros</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="legal">
+    <span>&copy; Marriage Certificate Apostilles</span>
+    <span>Un servicio de <a href="https://www.apostillellc.com/">American Apostille</a></span>
+    <span>Un servicio de documentos. No es un bufete de abogados.</span>
+  </div>
+</footer>
+
+<!-- WhatsApp chat button -->
+<a href="https://wa.me/18484677740?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20la%20apostilla%20de%20un%20acta%20de%20matrimonio." target="_blank" rel="noopener" aria-label="Chatee con nosotros por WhatsApp" style="position:fixed;right:20px;bottom:20px;z-index:9999;width:56px;height:56px;border-radius:50%;background:#25D366;box-shadow:0 4px 14px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="30" height="30" fill="#ffffff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+</body>
+</html>
