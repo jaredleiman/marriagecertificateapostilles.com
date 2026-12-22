@@ -299,6 +299,52 @@
     max-width: 880px;
     margin-bottom: 64px;
   }
+  .faqsec {
+    background: var(--midnight);
+    padding: 96px 56px;
+    border-top: 1px solid var(--hairline);
+  }
+  .faqsec .inner { max-width: 1400px; margin: 0 auto; }
+  .faqsec .section-label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--champagne);
+    font-weight: 500;
+    padding-top: 10px;
+    border-top: 1px solid var(--champagne);
+    display: inline-block;
+    margin-bottom: 32px;
+  }
+  .faqsec h2 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: clamp(28px, 3.4vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    max-width: 880px;
+    margin-bottom: 48px;
+  }
+  .faqsec .faq-list { max-width: 880px; }
+  .faqsec .faq-entry { border-top: 1px solid var(--rule); padding: 28px 0; }
+  .faqsec .faq-entry:last-child { border-bottom: 1px solid var(--rule); }
+  .faqsec .faq-entry h3 {
+    font-family: 'Newsreader', serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.25;
+    color: var(--ink);
+    margin: 0 0 10px;
+  }
+  .faqsec .faq-entry p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--ink-dim);
+    font-weight: 300;
+    margin: 0;
+    max-width: 800px;
+  }
   .usecase-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -844,6 +890,7 @@
     .stakes { padding: 64px 24px; }
     .stakes .inner { grid-template-columns: 1fr; gap: 24px; }
     .usecases { padding: 64px 24px; }
+    .faqsec { padding: 64px 24px; }
     .usecase-grid { grid-template-columns: 1fr; }
     .usecase, .usecase.lead { padding: 36px 28px; }
     .pitfall { padding: 56px 24px; }
@@ -867,6 +914,46 @@
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Marriage Certificate Apostilles","url":"https://www.marriagecertificateapostilles.com/","telephone":"+1-848-467-7740","email":"jared@apostillellc.com","description":"Apostille and authentication of marriage certificates for use abroad, including consular marriage registration, foreign spousal residency, and citizenship through marriage.","parentOrganization":{"@type":"Organization","name":"American Apostille","legalName":"American Apostille and Notary Services LLC","url":"https://www.apostillellc.com"}}
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Marriage Certificate Apostilles", "url": "https://www.marriagecertificateapostilles.com/"}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the three-month rule?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Article 161 of the Federal Civil Code gives Mexicans who married abroad three months from their arrival in Mexico to transcribe the marriage record. Filed inside the window, the marriage's civil effects in Mexico run from the wedding date; filed later, they run from the inscription. Late filing is accepted."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is transcribing a U.S. marriage in Portugal mandatory?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, when at least one spouse is a Portuguese national. Marriage is a fact subject to mandatory registration under Portuguese law, and until the transcription is made the marriage cannot be relied on or proved in Portugal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a U.S. marriage count in Nicaragua without inscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The marriage is valid where it was celebrated, but it produces no Nicaraguan record until it is inscribed in the Registro Civil de las Personas, the civil registry the Consejo Supremo Electoral administers. Nicaraguan files that run on marital status read that registry, not the American certificate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a U.S. marriage have to be registered in Spain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When at least one spouse is a Spanish national, yes. The marriage is valid from the wedding day, but under Article 61 of the Spanish Civil Code full recognition in Spain requires its inscription in the Civil Registry. Until the entry exists, Spanish offices have no record of the marriage to consult."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <nav class="top">
@@ -1056,6 +1143,30 @@
     <h2>Tell us where the certificate is going. <em>We will handle the chain.</em></h2>
     <p>Every request is reviewed before we quote. State of issue, destination country, document quantity, and the specific authentication path — all of it factors in.</p>
     <a href="/contact/" class="btn-primary">Begin Your Request <span class="arrow">→</span></a>
+  </div>
+</section>
+<section class="faqsec">
+  <div class="inner">
+    <span class="section-label">Common Questions</span>
+    <h2>What couples ask before they file</h2>
+    <div class="faq-list">
+      <div class="faq-entry">
+        <h3>What is the three-month rule?</h3>
+        <p>Article 161 of the Federal Civil Code gives Mexicans who married abroad three months from their arrival in Mexico to transcribe the marriage record. Filed inside the window, the marriage's civil effects in Mexico run from the wedding date; filed later, they run from the inscription. Late filing is accepted.</p>
+      </div>
+      <div class="faq-entry">
+        <h3>Is transcribing a U.S. marriage in Portugal mandatory?</h3>
+        <p>Yes, when at least one spouse is a Portuguese national. Marriage is a fact subject to mandatory registration under Portuguese law, and until the transcription is made the marriage cannot be relied on or proved in Portugal.</p>
+      </div>
+      <div class="faq-entry">
+        <h3>Does a U.S. marriage count in Nicaragua without inscription?</h3>
+        <p>The marriage is valid where it was celebrated, but it produces no Nicaraguan record until it is inscribed in the Registro Civil de las Personas, the civil registry the Consejo Supremo Electoral administers. Nicaraguan files that run on marital status read that registry, not the American certificate.</p>
+      </div>
+      <div class="faq-entry">
+        <h3>Does a U.S. marriage have to be registered in Spain?</h3>
+        <p>When at least one spouse is a Spanish national, yes. The marriage is valid from the wedding day, but under Article 61 of the Spanish Civil Code full recognition in Spain requires its inscription in the Civil Registry. Until the entry exists, Spanish offices have no record of the marriage to consult.</p>
+      </div>
+    </div>
   </div>
 </section>
 <footer class="site">
